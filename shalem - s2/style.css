@@ -1,0 +1,43 @@
+canvas {
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+p {
+	margin: 0 auto; 
+	position: absolute;
+	font: 18px Verdana;
+	color: #34cbd6;
+	height: 30px;
+	width: 100%; 
+	top: calc(87% - 12.5px); 
+	left: 0; 
+	right: 0;
+	text-align: center; 
+	text-shadow: 0 0 2px white;
+}
+p a {
+	text-decoration: none;
+	color: #1eda47;
+}
+span {
+	font-size: 22px;
+}
+p > a:first-of-type {
+	font-size: 300px;
+
+}
+body {
+	overflow: hidden;
+}
+#imagen-central {
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 200px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3); 
+  z-index: 1;
+}
